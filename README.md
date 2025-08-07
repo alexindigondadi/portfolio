@@ -1,4 +1,4 @@
-# kubectl
+# ros_node_pattern
 
 Xcode plugin to display an image on the background of the editor
 
