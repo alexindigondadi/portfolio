@@ -1,4 +1,4 @@
-# ros_node_pattern
+# swarm-tests
 
 Xcode plugin to display an image on the background of the editor
 
