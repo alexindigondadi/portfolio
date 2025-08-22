@@ -1,4 +1,4 @@
-# swarm-tests
+# Cordova
 
 Xcode plugin to display an image on the background of the editor
 
