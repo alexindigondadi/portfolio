@@ -1,4 +1,4 @@
-# Cordova
+# FaceDetection
 
 Xcode plugin to display an image on the background of the editor
 
